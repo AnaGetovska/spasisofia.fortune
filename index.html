@@ -411,6 +411,10 @@
             document.getElementById('luckText').textContent = luck;
             document.getElementById('luckResult').classList.add('show');
             document.getElementById('btnLuck').disabled = true;
+
+            setTimeout(() => {
+                document.getElementById('luckResult').scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }, 100);
         }
 
         function showChallenge() {
@@ -424,6 +428,10 @@
             document.getElementById('challengeText').textContent = challenge;
             document.getElementById('challengeResult').classList.add('show');
             document.getElementById('btnChallenge').disabled = true;
+
+            setTimeout(() => {
+                document.getElementById('challengeResult').scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }, 100);
         }
 
         // Create snowflakes
