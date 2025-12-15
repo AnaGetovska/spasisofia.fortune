@@ -286,11 +286,11 @@
 
         <div class="winter-decoration">❄️ 🎄 ⭐ 🎄 ❄️</div>
 
-        <h1>Коледен Късмет от Спаси София</h1>
-
-        <p class="subtitle">
-            Избери своя коледен късмет или предизвикателство за новата година!<br>
-            Можеш да натиснеш всеки бутон само по веднъж.
+        <h1 style="color: #f2b518;">
+            Изтегли късмет и предизвикателство от Спаси София
+        </h1>
+        <p class="subtitle" style="color: white;">
+            Можеш да натиснеш всеки бутон само веднъж.
         </p>
 
         <div class="buttons-container">
@@ -365,7 +365,10 @@
             "Ще получиш вдъхновение да обновиш нещо в блока си!",
             "Ще направиш нещо хубаво с ръцете си, на което много хора ще се зарадват!",
             "Ще бъдеш желана компания за нови хора!",
-            "Ще изхвърлиш стари вещи и ще отвориш място на нещо ново и мечтано!"
+            "Ще изхвърлиш стари вещи и ще отвориш място на нещо ново и мечтано!",
+            "Ще откриеш ново любимо място в София!",
+            "Ще откриеш ново любимо място в квартала ти!",
+            "Предстои ти година на нови идеи как да подобриш средата, в която живееш!"
         ];
 
         // Предизвикателства
@@ -381,7 +384,12 @@
             "Включи се в добра кауза с помощ или дарение!",
             "Посети възрастен роднина или съсед!",
             "Направи онова нещо, което отдавна отлагаш и това ще ти донесе късмет!",
-            "Направи жест към някой, който не очаква!"
+            "Направи жест към някой, който не очаква!",
+            "Пусни сигнал за нещо нередно в квартала ти!<br>На сайт: <a href='https://call.sofia.bg' target='_blank' style='color: #f2b518;'>call.sofia.bg</a>",
+            "Спестявай като използваш градски транспорт по-често!",
+            "Върви по-често пеша за здраве!",
+            "Започни да спестяваш повече пари от днес!",
+            "Постави си нова цел за повече движение и спорт!"
         ];
 
         // Check localStorage for previous clicks
@@ -397,7 +405,7 @@
         if (challengeClicked) {
             document.getElementById('btnChallenge').disabled = true;
             document.getElementById('challengeResult').classList.add('show');
-            document.getElementById('challengeText').textContent = challengeClicked;
+            document.getElementById('challengeText').innerHTML = challengeClicked;
         }
 
         function showLuck() {
@@ -425,7 +433,7 @@
 
             localStorage.setItem('spasisofia_challenge_clicked', challenge);
 
-            document.getElementById('challengeText').textContent = challenge;
+            document.getElementById('challengeText').innerHTML = challenge;
             document.getElementById('challengeResult').classList.add('show');
             document.getElementById('btnChallenge').disabled = true;
 
